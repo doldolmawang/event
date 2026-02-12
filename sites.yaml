@@ -1,0 +1,16 @@
+sites:
+  - code: samsung
+    name: Samsung Electronics
+    base_url: https://www.samsung.com
+    events_path: /sec/event
+    notes: 공식 이벤트 페이지 기준
+
+  - code: lg
+    name: LG Electronics
+    base_url: https://www.lge.co.kr
+    events_path: /benefits/event
+
+  - code: hyundai
+    name: Hyundai Motor Company
+    base_url: https://www.hyundai.com
+    events_path: /kr/ko/event
