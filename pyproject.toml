@@ -1,0 +1,7 @@
+[build-system]
+requires = []
+build-backend = "setuptools.build_meta:__legacy__"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+addopts = "-q"
